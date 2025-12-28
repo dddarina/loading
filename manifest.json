@@ -1,0 +1,11 @@
+{
+  "name": "Новогодние салаты 2024",
+  "short_name": "Новогодние рецепты",
+  "description": "Лучшие рецепты новогодних салатов",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#d32f2f",
+  "theme_color": "#d32f2f",
+  "orientation": "portrait",
+  "lang": "ru"
+}
