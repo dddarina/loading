@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новогодние салаты 2024</title>
+    
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+        
+        .hidden {
+            display: none !important;
+        }
+        
+        .fa-redo::before { content: '↻'; }
+        .fa-exclamation-triangle::before { content: '⚠'; }
+        .fa-wifi::before { content: '📶'; }
+        .fa-wifi-slash::before { content: '📵'; }
+        .fa-moon::before { content: '🌙'; }
+        .fa-sun::before { content: '☀'; }
+        .fa-sync-alt::before { content: '🔄'; }
+        .fa-utensils::before { content: '🍽'; }
+        .fa-info-circle::before { content: 'ℹ'; }
+        .fa-share-alt::before { content: '📤'; }
+        .fa-bookmark::before { content: '🔖'; }
+        .fa-calendar::before { content: '📅'; }
+        .fa-clock::before { content: '⏰'; }
+    </style>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%2328a745%22/><text y=%22.9em%22 font-size=%2290%22 fill=%22white%22>🥗</text></svg>">
+</head>
+<body>
+    <div id="loading-overlay" class="active">
+        <div class="loading-content">
+            <div class="loading-spinner">
+                <div class="spinner-circle"></div>
+                <div class="spinner-circle"></div>
+                <div class="spinner-circle"></div>
+            </div>
+            <h2 class="loading-text">Загружаем рецепты...</h2>
+            <p class="loading-subtext">Готовим для вас лучшие новогодние салаты</p>
+        </div>
+    </div>
+
+    <div id="error-overlay">
+        <div class="error-content">
+            <div class="error-icon">
+                <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <h2 class="error-text">Нет подключения к сети</h2>
+            <p class="error-subtext">Не удалось загрузить новые рецепты. Проверьте подключение к интернету.</p>
+            <div class="error-actions">
+                <button id="retry-btn" class="btn btn-primary">
+                    <i class="fas fa-redo"></i> Повторить попытку
+                </button>
+                <button id="offline-btn" class="btn btn-secondary">
+                    Продолжить в офлайн-режиме
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="app-content" class="hidden">
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>Новогодние рецепты</span>
+                    </div>
+                    <nav class="nav">
+                        <a href="#" class="nav-link active">Все салаты</a>
+                        <a href="#" class="nav-link">Классика</a>
+                        <a href="#" class="nav-link">Русская кухня</a>
+                        <a href="#" class="nav-link">Современные</a>
+                        <a href="#" class="nav-link">Здоровые</a>
+                    </nav>
+                    <div class="header-actions">
+                        <button class="btn-icon" id="theme-toggle" title="Сменить тему">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                        <button class="btn-icon" id="refresh-btn" title="Обновить">
+                            <i class="fas fa-sync-alt"></i>
+                        </button>
+                        <div class="connection-status" id="connection-status">
+                            <i class="fas fa-wifi"></i>
+                            <span>Онлайн</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">Лучшие новогодние салаты 2025</h1>
+                    <p class="page-subtitle">Традиционные и современные рецепты для праздничного стола</p>
+                </div>
+
+                <div class="articles-container" id="articles-container">
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <span>С наступающим Новым годом!!!</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
